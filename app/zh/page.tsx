@@ -7,22 +7,19 @@ export default function ChineseHome() {
       name: "A 套餐",
       price: "1,600,000 VND",
       label: "BASIC",
-      description:
-        "基础套餐，可选择按摩护理或韩式理发护理。",
+      description: "基础套餐，可选择按摩护理或韩式理发护理。",
     },
     {
       name: "B 套餐",
       price: "2,000,000 VND",
       label: "SIGNATURE",
-      description:
-        "青龙列车的人气招牌套餐。",
+      description: "青龙列车的人气招牌套餐。",
     },
     {
       name: "C 套餐",
       price: "3,000,000 VND",
       label: "PREMIUM",
-      description:
-        "高级套餐，可查看工作人员照片资料后进行选择。",
+      description: "高级套餐，可查看工作人员照片资料后进行选择。",
     },
   ];
 
@@ -84,12 +81,12 @@ export default function ChineseHome() {
     {
       question: "如何预约？",
       answer:
-        "请发送到店日期、人数和希望使用的套餐，我们会为您确认预约情况。",
+        "请通过微信联系我们，并发送到店日期、人数和希望使用的套餐，我们会为您确认预约情况。",
     },
     {
       question: "当天可以预约吗？",
       answer:
-        "可以当天咨询，但可预约时间会根据当天情况有所不同，建议到店前提前确认。",
+        "可以当天通过微信咨询，但可预约时间会根据当天情况有所不同，建议到店前提前确认。",
     },
     {
       question: "皮肤或身体状况不佳也可以使用服务吗？",
@@ -184,7 +181,7 @@ export default function ChineseHome() {
               </h1>
 
               <p className="mt-3 text-base text-gray-200 md:text-lg">
-                按摩 · 韩式理发护理 · 套餐价格 · 预约咨询
+                按摩 · 韩式理发护理 · 套餐价格 · 微信预约
               </p>
 
               <div className="mt-6 flex flex-col gap-3 sm:flex-row">
@@ -196,12 +193,10 @@ export default function ChineseHome() {
                 </a>
 
                 <a
-                  href="https://open.kakao.com/o/spDLeJPi"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="rounded-xl border border-[#d7ad58]/60 px-6 py-3 text-center font-black text-[#e7c06e] transition hover:bg-[#d7ad58]/10"
+                  href="#reservation"
+                  className="rounded-xl border border-[#07C160]/70 px-6 py-3 text-center font-black text-[#07C160] transition hover:bg-[#07C160]/10"
                 >
-                  在线预约
+                  微信咨询
                 </a>
               </div>
             </div>
@@ -263,9 +258,7 @@ export default function ChineseHome() {
                   {course.label}
                 </p>
 
-                <h3 className="mt-3 text-3xl font-black">
-                  {course.name}
-                </h3>
+                <h3 className="mt-3 text-3xl font-black">{course.name}</h3>
 
                 <p className="mt-5 text-3xl font-black text-[#e7c06e]">
                   {course.price}
@@ -276,12 +269,10 @@ export default function ChineseHome() {
                 </p>
 
                 <a
-                  href="https://open.kakao.com/o/spDLeJPi"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-auto block rounded-xl border border-[#d7ad58]/40 px-5 py-3 text-center font-bold text-[#e7c06e] transition hover:bg-[#d7ad58] hover:text-[#06162b]"
+                  href="#reservation"
+                  className="mt-auto block rounded-xl border border-[#07C160]/50 px-5 py-3 text-center font-bold text-[#07C160] transition hover:bg-[#07C160] hover:text-white"
                 >
-                  预约咨询
+                  微信预约咨询
                 </a>
               </div>
             ))}
@@ -463,36 +454,41 @@ export default function ChineseHome() {
         </div>
       </section>
 
-      {/* RESERVATION */}
+      {/* WECHAT RESERVATION */}
       <section id="reservation" className="bg-[#091d38]">
         <div className="mx-auto max-w-6xl px-5 py-16 md:px-6 md:py-20">
-          <div className="rounded-3xl border border-[#d7ad58]/30 bg-[#06162b] p-7 text-center shadow-2xl md:p-12">
-            <p className="text-xs font-black tracking-[0.3em] text-[#d7ad58]">
-              RESERVATION
+          <div className="rounded-3xl border border-[#07C160]/30 bg-[#06162b] p-7 text-center shadow-2xl md:p-12">
+            <p className="text-xs font-black tracking-[0.3em] text-[#07C160]">
+              WECHAT RESERVATION
             </p>
 
             <h2 className="mt-3 text-3xl font-black md:text-4xl">
-              青龙列车预约咨询
+              青龙列车微信预约
             </h2>
 
             <p className="mx-auto mt-4 max-w-xl leading-7 text-gray-400">
               请告诉我们到店日期、人数以及希望使用的套餐，
-              我们会为您确认预约情况。
+              我们会通过微信为您确认预约情况。
             </p>
 
-            <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
-              <a
-                href="https://open.kakao.com/o/spDLeJPi"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-xl bg-[#FEE500] px-8 py-4 font-black text-[#191919]"
-              >
-                KakaoTalk 预约
-              </a>
+            <div className="mx-auto mt-8 max-w-sm rounded-3xl bg-white p-4 shadow-xl">
+              <Image
+                src="/wechat-qr.png"
+                alt="岘港青龙列车微信预约二维码"
+                width={500}
+                height={500}
+                className="mx-auto h-auto w-full rounded-2xl"
+              />
+            </div>
 
-              <div className="rounded-xl border border-[#d7ad58]/50 px-8 py-4 font-black text-[#e7c06e]">
-                微信咨询即将开放
-              </div>
+            <div className="mt-6">
+              <p className="text-xl font-black text-[#07C160]">
+                微信号：dananghyun
+              </p>
+
+              <p className="mt-3 text-sm leading-7 text-gray-400">
+                请扫描二维码添加微信，或搜索微信号 dananghyun 进行预约咨询。
+              </p>
             </div>
           </div>
         </div>
@@ -503,17 +499,15 @@ export default function ChineseHome() {
         © 2026 青龙列车. All Rights Reserved.
       </footer>
 
-      {/* FLOATING CONTACT */}
+      {/* FLOATING WECHAT */}
       <div className="fixed bottom-5 right-4 z-50 flex flex-col gap-2 md:bottom-7 md:right-7">
         <a
-          href="https://open.kakao.com/o/spDLeJPi"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="KakaoTalk预约咨询"
-          className="flex items-center gap-2 rounded-full bg-[#FEE500] px-4 py-3 font-black text-[#191919] shadow-xl transition hover:scale-105"
+          href="#reservation"
+          aria-label="微信预约咨询"
+          className="flex items-center gap-2 rounded-full bg-[#07C160] px-4 py-3 font-black text-white shadow-xl transition hover:scale-105 hover:bg-[#06ad56]"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#191919] text-[10px] font-black text-[#FEE500]">
-            TALK
+          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white text-[10px] font-black text-[#07C160]">
+            微信
           </span>
 
           <span className="text-sm">预约咨询</span>
