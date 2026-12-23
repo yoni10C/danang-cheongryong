@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "岘港青龙列车官方网站 | 按摩·韩式理发护理价格及微信预约",
+  title: {
+    absolute:
+      "岘港青龙列车官方网站 | 按摩·韩式理发护理价格及微信预约",
+  },
 
   description:
     "岘港青龙列车官方网站。提供按摩、韩式理发护理、A·B·C套餐价格、店内环境、使用指南及微信预约信息。微信号：dananghyun。",
@@ -22,11 +25,12 @@ export const metadata: Metadata = {
   ],
 
   alternates: {
-    canonical: "/zh",
+    canonical: "https://danangcheongryong.com/zh",
     languages: {
-      ko: "/",
-      "zh-CN": "/zh",
-      "x-default": "/",
+      ko: "https://danangcheongryong.com",
+      "zh-CN": "https://danangcheongryong.com/zh",
+      ja: "https://danangcheongryong.com/ja",
+      "x-default": "https://danangcheongryong.com",
     },
   },
 
@@ -37,6 +41,7 @@ export const metadata: Metadata = {
     url: "https://danangcheongryong.com/zh",
     siteName: "岘港青龙列车",
     locale: "zh_CN",
+    alternateLocale: ["ko_KR", "ja_JP"],
     type: "website",
     images: [
       {
@@ -71,5 +76,5 @@ export default function ChineseLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return <>{children}</>;
+  return <div lang="zh-CN">{children}</div>;
 }
